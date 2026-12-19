@@ -14,3 +14,6 @@ Define versioned unit identity, status/briefing, message envelope, resource budg
 Two independent local instance configurations can use separate state roots without collisions; manager replacement preserves identity and history; scoped messages and artifacts carry unit IDs; unauthorized cross-unit access is denied; schema migration preserves existing records. Preserve independent QA and human merge approval. No V2/V3 feature is required for the QuantPiece demo.
 
 See [V2](../vision/napoleon-v2-federated-organization.md) and [V3](../vision/napoleon-v3-executive-operating-system.md).
+
+## Future recursive escalation and external collaboration
+Preserve parent goal IDs, versioned constraints, evidence references, feasibility status and escalation provenance in extensible contracts. V2 adds recursive goal decomposition and upward capability/risk assessment; V3 adds external advisory councils with human-approved participation and disclosure. V1 does not require distributed escalation or meeting adapters. See V2/V3 vision documents.
