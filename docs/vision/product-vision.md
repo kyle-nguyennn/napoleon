@@ -23,3 +23,6 @@ Cross-provider governance, persistent institutional identity, independent verifi
 Working V1 demo, reproducible benchmarks, real design partner feedback, retention/usage, cost model, security boundaries and credible expansion roadmap. No fabricated traction, revenue, market size or customer claims. QuantPiece remains a separate product and first potential internal customer; Napoleon commercialization is an independent opportunity, not a pivot decision.
 
 See [V2](napoleon-v2-federated-organization.md) and [V3](napoleon-v3-executive-operating-system.md).
+
+## Expansion: organizational judgment and external collaboration
+V2 managers recursively assess feasibility and escalate evidence gaps to human leadership, including recommendations to seek external expertise. V3 extends the Executive War Room into hybrid advisory councils with external humans and persistent AI managers through approved online meeting or in-person voice interfaces. Value hypothesis: reduce coordination overhead and improve expert consultation while preserving human authority, consent and confidentiality. Validate demand and platform integration feasibility before commercial claims.
