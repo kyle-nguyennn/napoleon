@@ -1,13 +1,13 @@
 # Roadmap
 
 P0: validate CLI authentication and noninteractive flags.
-P1: delegate one sandbox task.
-P2: adapters and structured results.
-P3: worktrees and concurrency.
-P4: MCP and manager profile.
-P5: independent QA and GitHub integration.
-P6: SQLite and recovery.
-P7: mobile control.
-P8: empirical routing and escalation.
+P1: delegate one sandbox task; persistent JSONL events and live Markdown engineering journal, including permitted provider-exposed reasoning and decision summaries.
+P2: adapters, structured results and communication.
+P3: worktrees, concurrency and durable agent mailboxes.
+P4: MCP, manager profile and authenticated human intervention with versioned contracts.
+P5: independent QA, GitHub integration and decision audit trail.
+P6: SQLite, recovery and event replay.
+P7: remote monitoring and control.
+P8: empirical routing and escalation using historical events.
 
-All phases are pending; this repository is a scaffold.
+See design documents 11–13 for communication, journal and intervention requirements. All phases are pending; this repository is a scaffold.
