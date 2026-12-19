@@ -7,3 +7,6 @@ Human directives are authoritative within system safety and permission constrain
 Proposed modules: control/{intervention,directives}.py.
 
 Acceptance: a correction invalidates superseded results, pause prevents new dispatch, resume respects current contracts, unauthorized directives are rejected, and all interventions are replayable.
+
+## Native team intervention
+Forward directives through validated harness controls where available; otherwise stop new global dispatch, cancel/restart at safe task boundaries or await completion and reject stale results. Never claim a native child was paused or notified without acknowledgment. Track parent and child scope and enforce contract revisions at global acceptance.
