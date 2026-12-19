@@ -13,3 +13,6 @@ Proposed CLI: napo logs --follow; --agent ID; --type decision/message. Markdown 
 Proposed modules: observability/{event,event_store,journal,renderer,redaction}.py. Reuse telemetry for cost and metrics rather than duplicating event ownership.
 
 Acceptance: concurrent producers preserve event order and IDs; restart recovers persisted events; Markdown replay matches event history; secret fixtures are redacted; absent reasoning is explicitly marked unavailable; logs never grant permissions.
+
+## Native event ingestion
+Normalize native hooks/streams into global events with parent execution ID, native session/agent ID, source event ID, provenance and visibility (full/partial/unavailable). Deduplicate and preserve source timestamps; global sequence is ingestion order, not causal order. Record unavailable child events explicitly. Never infer private reasoning or claim complete coverage. Team-level results and evidence remain mandatory.
