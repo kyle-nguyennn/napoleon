@@ -1,13 +1,13 @@
 # Roadmap
 
-P0: validate CLI authentication and noninteractive flags.
-P1: delegate one sandbox task; persistent JSONL events and live Markdown engineering journal, including permitted provider-exposed reasoning and decision summaries.
-P2: adapters, structured results and communication.
-P3: worktrees, concurrency and durable agent mailboxes.
-P4: MCP, manager profile and authenticated human intervention with versioned contracts.
-P5: independent QA, GitHub integration and decision audit trail.
-P6: SQLite, recovery and event replay.
-P7: remote monitoring and control.
-P8: empirical routing and escalation using historical events.
+P0 (#3): validate CLI authentication, noninteractive flags, native subagents/teams, hooks, events, cancellation, isolation and quota visibility.
+P1 (#10): delegate one sandbox task using Copilot/Codex candidates; persistent JSONL and live Markdown journal with permitted exposed reasoning and provenance.
+P2 (#15): capability-aware adapters for individual agents and native teams; cross-harness communication.
+P3 (#20): global DAG scheduling, worktree ownership, concurrency budgets and cross-harness mailboxes; reuse local scheduling.
+P4 (#25): MCP, portable manager role and authenticated human intervention with versioned contracts.
+P5 (#31): independent QA, GitHub integration and decision audit trail; QuantPiece pilot.
+P6 (#35): SQLite, recovery and event replay across native sessions.
+P7 (#38): remote monitoring and control.
+P8 (#43): empirical routing and escalation across individual agents and native teams.
 
-See design documents 11–13 for communication, journal and intervention requirements. All phases are pending; this repository is a scaffold.
+Master tracker #44. See design 14 for reuse boundaries. All phases pending; scaffold only. Native team support is conditional on P0 evidence, not a prerequisite for the first single-agent demo.
