@@ -1,0 +1,4 @@
+projects:
+  quantpiece:
+    repository: kyle-nguyennn/market-ai-platform
+    base_branch: feat/react-monaco-workbench

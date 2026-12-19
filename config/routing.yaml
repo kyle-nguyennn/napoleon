@@ -1,0 +1,3 @@
+default: lowest_sufficient_capability
+escalate_on: [verification_failure, ambiguity, unavailable_worker]
+max_attempts: 3

@@ -1,0 +1,3 @@
+human_merge_approval: true
+worker_protected_test_writes: false
+production_access: false

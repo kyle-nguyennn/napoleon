@@ -1,0 +1,3 @@
+manager: copilot
+workers: [codex, claude, copilot, gemini]
+# Authentication and commands require local validation.
