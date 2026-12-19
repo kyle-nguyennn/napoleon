@@ -11,3 +11,5 @@ P7 (#38): remote monitoring and control.
 P8 (#43): empirical routing and escalation across individual agents and native teams.
 
 Master tracker #44. See design 14 for reuse boundaries. All phases pending; scaffold only. Native team support is conditional on P0 evidence, not a prerequisite for the first single-agent demo.
+
+Extension: P0 probes custom endpoints; P2 delivers configurable provider/model/harness registry and trusted plugin interface; P8 routes across approved hosted and self-hosted capacity. See design 15 and extension tickets.
