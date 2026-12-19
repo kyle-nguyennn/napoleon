@@ -1,0 +1,25 @@
+# Napoleon — Product vision and commercialization thesis
+
+Status: exploratory; not a validated business plan.
+
+## Pitch
+Napoleon is the organizational control plane for human-led, AI-operated companies. Start with an autonomous engineering department that coordinates existing coding agents across providers, then connect persistent departments and give executives a shared decision-to-execution workspace.
+
+## Problem and wedge
+Founders using multiple agent harnesses must manually allocate work, reconcile outputs, manage context and verify results. Existing harnesses can coordinate local agents; Napoleon aims to coordinate across harnesses and eventually departments. Initial customer hypothesis: technical founders and small software teams with heterogeneous models and limited engineering management capacity.
+
+## Product generations
+V1: autonomous engineering department, verified delivery, portable manager, persistent journal and bring-your-own models/harnesses.
+V2: federated organizational units with owned state, cross-unit commitments and shared resource governance.
+V3: Executive War Room, evidence-backed deliberation and approved decisions translated into verified execution.
+
+## Validation and go-to-market
+Dogfood on Napoleon and QuantPiece; measure verified task completion, cost, human intervention time and defects versus manual/single-harness workflows. Interview technical founders about coordination pain and willingness to pay. Recruit design partners; test local-first onboarding and paid governance/collaboration pilots. Explore open-core, hosted control plane and enterprise self-hosted offerings without committing license or pricing yet. Provider terms, data privacy, security and deployment economics need review.
+
+## Differentiation hypotheses
+Cross-provider governance, persistent institutional identity, independent verification, shared resource allocation and decision-to-execution traceability. Group chat alone is not a moat. Validate against existing agent orchestration and enterprise workflow products before external competitive claims.
+
+## Pitch evidence checklist
+Working V1 demo, reproducible benchmarks, real design partner feedback, retention/usage, cost model, security boundaries and credible expansion roadmap. No fabricated traction, revenue, market size or customer claims. QuantPiece remains a separate product and first potential internal customer; Napoleon commercialization is an independent opportunity, not a pivot decision.
+
+See [V2](napoleon-v2-federated-organization.md) and [V3](napoleon-v3-executive-operating-system.md).
