@@ -16,3 +16,6 @@ Extension: P0 probes custom endpoints; P2 delivers configurable provider/model/h
 
 ## Future generations and V1 compatibility
 Keep P0–P8 as the V1 delivery scope. P1 contracts/events carry stable unit identity; P2 manager identity independent of harness; P6 configurable isolated state roots and migration; P8 budget interfaces scoped to unit. See design 16. Future V2 federation and V3 executive war room are separately scoped in docs/vision; no future phase is a prerequisite for the current demo. Commercialization is an exploratory hypothesis, not a pivot from QuantPiece.
+
+## V1 graduation (#50)
+After release readiness, use a pinned V1 runtime to manage a bounded improvement to Napoleon itself, with independent QA, isolated worktree, human merge approval, rollback and actual evidence. Demonstrate separate Napoleon and QuantPiece state roots and manager replacement. Produce V2 handoff from observed limitations. V2/V3 remain future scope; no live self-modification.
