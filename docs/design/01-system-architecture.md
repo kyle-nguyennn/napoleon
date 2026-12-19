@@ -22,3 +22,6 @@ flowchart TD
 ```
 
 Reuse native subagents, local messaging, hooks, context management and worktrees when validated. Build cross-harness coordination, global dependency scheduling, identity, resource allocation, evidence gates and human directives. Never assume native capabilities from product branding; probe installed versions and distinguish CLI, API and subscription entitlements. Fallback to bounded individual subprocesses when team interfaces are unavailable. Do not silently weaken isolation, budgets or QA. See design 14 for the adapter boundary.
+
+## Extensible fleet
+Provider, model and harness registries are independently configurable. Users may bring self-hosted inference, external APIs and trusted custom harness adapters; bare models require compatible agent loops. See design 15.
