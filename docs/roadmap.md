@@ -13,3 +13,6 @@ P8 (#43): empirical routing and escalation across individual agents and native t
 Master tracker #44. See design 14 for reuse boundaries. All phases pending; scaffold only. Native team support is conditional on P0 evidence, not a prerequisite for the first single-agent demo.
 
 Extension: P0 probes custom endpoints; P2 delivers configurable provider/model/harness registry and trusted plugin interface; P8 routes across approved hosted and self-hosted capacity. See design 15 and extension tickets.
+
+## Future generations and V1 compatibility
+Keep P0–P8 as the V1 delivery scope. P1 contracts/events carry stable unit identity; P2 manager identity independent of harness; P6 configurable isolated state roots and migration; P8 budget interfaces scoped to unit. See design 16. Future V2 federation and V3 executive war room are separately scoped in docs/vision; no future phase is a prerequisite for the current demo. Commercialization is an exploratory hypothesis, not a pivot from QuantPiece.
