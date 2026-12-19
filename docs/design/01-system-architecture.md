@@ -25,3 +25,6 @@ Reuse native subagents, local messaging, hooks, context management and worktrees
 
 ## Extensible fleet
 Provider, model and harness registries are independently configurable. Users may bring self-hosted inference, external APIs and trusted custom harness adapters; bare models require compatible agent loops. See design 15.
+
+## Organizational evolution
+V1 is one persistent organizational unit with a replaceable manager, scoped state root, stable identity and explicit authority. Global scheduling above refers to the unit scope in V1. Design interfaces for future parent/child federation without implementing it now. V2 federates independent units; V3 adds executive deliberation and decision-to-execution. See [design 16](16-organizational-unit-foundations.md), [V2](../vision/napoleon-v2-federated-organization.md), [V3](../vision/napoleon-v3-executive-operating-system.md) and [product vision](../vision/product-vision.md).
