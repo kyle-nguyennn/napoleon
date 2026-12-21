@@ -19,3 +19,16 @@ Keep P0–P8 as the V1 delivery scope. P1 contracts/events carry stable unit ide
 
 ## V1 graduation (#50)
 After release readiness, use a pinned V1 runtime to manage a bounded improvement to Napoleon itself, with independent QA, isolated worktree, human merge approval, rollback and actual evidence. Demonstrate separate Napoleon and QuantPiece state roots and manager replacement. Produce V2 handoff from observed limitations. V2/V3 remain future scope; no live self-modification.
+
+
+## Post-V1 extension: Programmatic Tool Calling (PTC)
+Proposed, not yet ticketed or committed delivery scope. Keep V1 P0–P8 and graduation #50 unchanged; existing native harness tools and MCP remain supported. See [engineering design](design/07-execution-isolation.md).
+
+| Phase | Deliverable | Dependencies and exit evidence |
+|---|---|---|
+| V1 compatibility only | Preserve capability/adapter, scoped identity, audit and policy boundaries already planned; no mandatory PTC implementation | P0–P8; unchanged demo acceptance |
+| V2 early — PTC pilot | Typed capability catalog, Python SDK proxy, versioned bounded RPC, interchangeable sandbox backend and host-side permission/budget gateway; local hardened Docker prototype and stronger isolation evaluation | V1 graduation; threat model; authorized read-only mock workflow with multiple calls in one generated program; denial, quotas, cancellation, redaction, cleanup and isolation tests |
+| V2 — Durable PTC | Approval pause/resume, checkpoints, idempotency, reconciliation, reproducible recorded-response replay, per-unit capability scopes; native SDK/MCP adapters and harness-native PTC compatibility | Pilot evidence and unit policy contracts; restart without duplicate effects; cross-unit escalation tests; independent QA |
+| V3 — Organizational workflow learning | Store versioned generated workflows, validate using independent tests, track reliability/cost, promote approved workflows into reusable departmental capabilities; evaluate remote execution and microVMs if needed | Durable PTC, workflow governance and evidence gates; no autonomous policy broadening or unapproved self-modification |
+
+Benchmark PTC against direct/native tool loops on representative Napoleon workflows and optional QuantPiece research/backtest workloads: task correctness, model calls and tokens, latency, cost, security and human approval overhead. Adopt selectively based on measured outcomes, not an assumption that MCP is obsolete. QuantPiece remains independent and is a potential internal consumer; strategy execution requires its own policy and risk controls.
