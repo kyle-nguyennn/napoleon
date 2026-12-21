@@ -28,3 +28,7 @@ Provider, model and harness registries are independently configurable. Users may
 
 ## Organizational evolution
 V1 is one persistent organizational unit with a replaceable manager, scoped state root, stable identity and explicit authority. Global scheduling above refers to the unit scope in V1. Design interfaces for future parent/child federation without implementing it now. V2 federates independent units; V3 adds executive deliberation and decision-to-execution. See [design 16](16-organizational-unit-foundations.md), [V2](../vision/napoleon-v2-federated-organization.md), [V3](../vision/napoleon-v3-executive-operating-system.md) and [product vision](../vision/product-vision.md).
+
+
+## Programmatic Tool Calling (PTC)
+Proposed post-V1 capability: a model generates bounded Python workflows against a scoped typed SDK. A separate disposable sandbox performs deterministic orchestration; its RPC proxy invokes host-side capabilities through a trusted gateway enforcing per-session authorization, budgets, approval policy and audit. Keep MCP, native SDKs, CLI and agent messaging as interchangeable integration adapters; PTC is a model-facing execution mode, not a replacement transport. Reuse validated harness-native PTC when policy permits; do not replace native harnesses or reimplement sandbox security. Direct calls remain useful for small workflows. See [execution isolation and PTC design](07-execution-isolation.md) and [roadmap](../roadmap.md). P0–P8 remain unchanged.
